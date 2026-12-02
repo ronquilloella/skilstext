@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>OBMC Enroll Now</title>
+
+	<style>
+	body{background: url("mcob.png") ;}
+  
+  .navbar{
+    background-color: #1B365D;
+  }
+  .navbar-brand, .nav-link{
+    color: #FFFFFF !important; 
+  }
+  .nav-link{
+    color: #FFD700 ;
+  }
+
+#aych1{background-color:white; color:#1B365D; }
+#aych2{background-color:#FFFFFFCC; color:#1B365D; margin-left: 100px; margin-right: 100px; border-radius: 20px; }
+
+  #myfooter {
+  background-color: #1B365D;
+  color: white;
+  padding: 10px;
+  text-align: center;
+}
+
+</style>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+<body>
+<nav class="navbar navbar-expand-lg" >
+<div class="container-fluid">
+<a class="navbar-brand"><img src="obmc.jpg" width="30" height="30" style="border-radius: 30px;">
+OBMC</a>
+    
+<div class="collapse navbar-collapse" id="navbarNav">
+<ul class="navbar-nav">
+<li class="nav-item">
+<a class="nav-link" href="https://obmontessori.edu.ph/angeles-admissions">Enroll Now</a>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+
+<div id="aych1"><h1 style="text-align: center;"> OBMC Student Enrollment Form </h1></div>
+
+<br>
+<div id="aych2">
+<h1> Student Information </h1>
+<label for="naming"> First Name </label>
+<input type="text" id="naming" name="naming" placeholder="Enter">
+
+<label for="ln"> Last Name </label>
+<input type="text" id="ln" name="naming" placeholder="Enter">
+<br>
+<label for="birthdate">Birth Date</label>
+<input 
+type="date" 
+id="birthdate" 
+name="birthdate" 
+min="2000-01-01" 
+max="2026-12-02" 
+required>
+<label for="gender"> Gender </label>
+<select name="gender" id="gender">
+<option value="boy">etc</option>
+<option value="girl">girl</option>
+<option value="etc">boy</option>
+</select>
+<label for="grade"> Grade Level </label>
+<select name="grade" id="grade">
+<option value="boy">7</option>
+<option value="girl">8</option>
+<option value="etc">9</option>
+<option value="girl">10</option>
+<option value="etc">11</option>
+<option value="girl">12</option>
+</select>
+
+<br>
+
+
+<h1> Contact Details </h1>
+<label for="ea"> Email Address </label>
+<br>
+<input type="text" id="ea" name="ea" placeholder="Enter">
+<br>
+<label for="c"> Contact Number </label>
+<br>
+<input type="text" id="c" name="naming" placeholder="Enter">
+
+<h1> Other Information </h1>
+<p> Mode of Learning </p>
+<input type="radio" id="R1" name="R" value="R1">
+<label for="R1"> Online</label>
+<br>
+<input type="radio" id="R2" name="R" value="R2">
+<label for="R2"> Face-to-Face </label>
+<br>
+<input type="checkbox" id="genre1" name="genre1" value="money">
+<label for="genre1"> I confirm that the information provided is true and complete </label>
+<br>
+
+ <input type="submit" value="Submit Enrollment">
+</select>
+</div>
+<br>
+<div id="myfooter">2026 Student Enrollment Page | 9 Emerald</div>
+</div>
+</body>
+</html>
